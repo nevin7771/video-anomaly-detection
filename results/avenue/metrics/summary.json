@@ -1,0 +1,542 @@
+{
+  "primary_protocol": [
+    "patch_max",
+    "global"
+  ],
+  "table": [
+    {
+      "variant": "cae-nomotion",
+      "label": "CAE (appearance only)",
+      "score": "mean",
+      "protocol": "global",
+      "n_seeds": 1,
+      "auc": 0.8542861845133454,
+      "auc_std": 0.0,
+      "eer": 0.21606280883628115,
+      "eer_std": 0.0,
+      "pr_auc": 0.6381852154859093,
+      "pr_auc_std": 0.0
+    },
+    {
+      "variant": "cae-nomotion",
+      "label": "CAE (appearance only)",
+      "score": "mean",
+      "protocol": "per-video",
+      "n_seeds": 1,
+      "auc": 0.7849841767805599,
+      "auc_std": 0.0,
+      "eer": 0.2885522427007733,
+      "eer_std": 0.0,
+      "pr_auc": 0.5522899783777537,
+      "pr_auc_std": 0.0
+    },
+    {
+      "variant": "cae-nomotion",
+      "label": "CAE (appearance only)",
+      "score": "patch_max",
+      "protocol": "global",
+      "n_seeds": 1,
+      "auc": 0.8128559319580221,
+      "auc_std": 0.0,
+      "eer": 0.2736946470357656,
+      "eer_std": 0.0,
+      "pr_auc": 0.5765001066028598,
+      "pr_auc_std": 0.0
+    },
+    {
+      "variant": "cae-nomotion",
+      "label": "CAE (appearance only)",
+      "score": "patch_max",
+      "protocol": "per-video",
+      "n_seeds": 1,
+      "auc": 0.7492273061012983,
+      "auc_std": 0.0,
+      "eer": 0.3147078824521601,
+      "eer_std": 0.0,
+      "pr_auc": 0.5001314790513097,
+      "pr_auc_std": 0.0
+    },
+    {
+      "variant": "cae",
+      "label": "CAE + motion",
+      "score": "mean",
+      "protocol": "global",
+      "n_seeds": 3,
+      "auc": 0.8359569337333358,
+      "auc_std": 0.0006998669627629649,
+      "eer": 0.2516406618104141,
+      "eer_std": 0.001319347036039106,
+      "pr_auc": 0.6405268754648457,
+      "pr_auc_std": 0.0007566926046849369
+    },
+    {
+      "variant": "cae",
+      "label": "CAE + motion",
+      "score": "mean",
+      "protocol": "per-video",
+      "n_seeds": 3,
+      "auc": 0.790126692165457,
+      "auc_std": 0.0004412652386199511,
+      "eer": 0.2858866273890268,
+      "eer_std": 0.0003483532626633741,
+      "pr_auc": 0.5839976140171994,
+      "pr_auc_std": 0.001716734755053567
+    },
+    {
+      "variant": "cae",
+      "label": "CAE + motion",
+      "score": "patch_max",
+      "protocol": "global",
+      "n_seeds": 3,
+      "auc": 0.8233747088574641,
+      "auc_std": 0.0010242890364538777,
+      "eer": 0.2477885293057915,
+      "eer_std": 0.0015560800858665062,
+      "pr_auc": 0.5689241143458342,
+      "pr_auc_std": 0.001352978617439722
+    },
+    {
+      "variant": "cae",
+      "label": "CAE + motion",
+      "score": "patch_max",
+      "protocol": "per-video",
+      "n_seeds": 3,
+      "auc": 0.7925525603220608,
+      "auc_std": 0.0019316169726224474,
+      "eer": 0.2598171054468029,
+      "eer_std": 0.001470882249162822,
+      "pr_auc": 0.5453012479494814,
+      "pr_auc_std": 0.0015747814723675155
+    },
+    {
+      "variant": "vit",
+      "label": "Masked ViT-AE + motion",
+      "score": "mean",
+      "protocol": "global",
+      "n_seeds": 3,
+      "auc": 0.8782542571398593,
+      "auc_std": 0.0005258035764143737,
+      "eer": 0.18050114935104788,
+      "eer_std": 0.0009564572140437128,
+      "pr_auc": 0.7182525158006982,
+      "pr_auc_std": 0.0006903873239864816
+    },
+    {
+      "variant": "vit",
+      "label": "Masked ViT-AE + motion",
+      "score": "mean",
+      "protocol": "per-video",
+      "n_seeds": 3,
+      "auc": 0.8033458532047705,
+      "auc_std": 0.0022786467622541366,
+      "eer": 0.26471406598306946,
+      "eer_std": 0.002510941285838507,
+      "pr_auc": 0.6023712117299085,
+      "pr_auc_std": 0.0016982819312529895
+    },
+    {
+      "variant": "vit",
+      "label": "Masked ViT-AE + motion",
+      "score": "patch_max",
+      "protocol": "global",
+      "n_seeds": 3,
+      "auc": 0.848262918104438,
+      "auc_std": 0.00043916976259932884,
+      "eer": 0.2813882401182289,
+      "eer_std": 0.0017032061921080904,
+      "pr_auc": 0.6985990504875824,
+      "pr_auc_std": 0.001109656561688919
+    },
+    {
+      "variant": "vit",
+      "label": "Masked ViT-AE + motion",
+      "score": "patch_max",
+      "protocol": "per-video",
+      "n_seeds": 3,
+      "auc": 0.8135937410293949,
+      "auc_std": 0.001228316379743319,
+      "eer": 0.248494036465448,
+      "eer_std": 0.0022018478986170122,
+      "pr_auc": 0.5921309871449266,
+      "pr_auc_std": 0.0022278089015625494
+    }
+  ],
+  "primary": {
+    "cae-nomotion": {
+      "run": "cae-nomotion_s0",
+      "auc": 0.8128559319580221,
+      "eer": 0.2736946470357656,
+      "pr_auc": 0.5765001066028598,
+      "auc_ci95": [
+        0.7283232321965263,
+        0.8839164038102426
+      ],
+      "mannwhitney_u": 35037134.0,
+      "p_value": 0.0,
+      "cohens_d": 1.1709941827683346,
+      "threshold_p99_train": {
+        "tau": 0.03853997755578979,
+        "precision": 0.78,
+        "recall": 0.13658405172413793,
+        "f1": 0.2324621733149931,
+        "fpr": 0.01231484671029969
+      },
+      "params": 475245,
+      "fps_cpu": 323.6152030388822,
+      "train_sec": 151.4965033531189,
+      "epochs": 12,
+      "history": [
+        0.041642614482888876,
+        0.005601614385738339,
+        0.0028184697976414586,
+        0.0019432378549155006,
+        0.0014948580745266567,
+        0.0012358249227424534,
+        0.0010746801968886924,
+        0.0009861153388120445,
+        0.0009200530557919451,
+        0.0008886353584977103,
+        0.0008743431773299063,
+        0.0008848314476855309
+      ]
+    },
+    "cae": {
+      "run": "cae_s0",
+      "auc": 0.823281801228218,
+      "eer": 0.24912225722201767,
+      "pr_auc": 0.5697972824450237,
+      "auc_ci95": [
+        0.7655163866209239,
+        0.8743472428640955
+      ],
+      "mannwhitney_u": 35486528.0,
+      "p_value": 0.0,
+      "cohens_d": 1.2978239594139085,
+      "threshold_p99_train": {
+        "tau": 0.06862501938214946,
+        "precision": 0.6782608695652174,
+        "recall": 0.2101293103448276,
+        "f1": 0.320855614973262,
+        "fpr": 0.03186358939028591
+      },
+      "params": 476977,
+      "fps_cpu": 204.99121072415565,
+      "train_sec": 196.24288487434387,
+      "epochs": 12,
+      "history": [
+        0.12559104270078766,
+        0.033893912650225025,
+        0.006175458834598392,
+        0.0030699201308610575,
+        0.0022383910771065826,
+        0.001863535101735361,
+        0.001657651553691273,
+        0.0015464493001378337,
+        0.0014504113998657592,
+        0.0014175968523412732,
+        0.0013963457026427062,
+        0.0014278512172610828
+      ]
+    },
+    "vit": {
+      "run": "vit_s0",
+      "auc": 0.848813295661741,
+      "eer": 0.28090538956430333,
+      "pr_auc": 0.7001633148741694,
+      "auc_ci95": [
+        0.767438503038237,
+        0.9167892498576642
+      ],
+      "mannwhitney_u": 36587031.0,
+      "p_value": 0.0,
+      "cohens_d": 1.6485107729985917,
+      "threshold_p99_train": {
+        "tau": 0.19734199570446528,
+        "precision": 0.8677639046538025,
+        "recall": 0.4119073275862069,
+        "f1": 0.5586408476434052,
+        "fpr": 0.02006544953496383
+      },
+      "params": 2688768,
+      "fps_cpu": 237.685337862364,
+      "train_sec": 123.7705397605896,
+      "epochs": 20,
+      "history": [
+        0.1194049114702453,
+        0.04992886296880077,
+        0.014024152315523423,
+        0.00869976190692732,
+        0.006559455865653048,
+        0.005249270329802809,
+        0.004565395650939203,
+        0.004250335769439248,
+        0.004028279163782865,
+        0.003818807848007746,
+        0.0036915354988157328,
+        0.003745753695191422,
+        0.0036038369150228904,
+        0.0035005851819271774,
+        0.0033720612827635985,
+        0.0032500420060848265,
+        0.0032549348469613723,
+        0.0032563868149275512,
+        0.003218863638196613,
+        0.003248710782122864
+      ]
+    }
+  },
+  "runs": [
+    {
+      "run": "cae-nomotion_s0",
+      "variant": "cae-nomotion",
+      "score": "mean",
+      "protocol": "per-video",
+      "auc": 0.7849841767805599,
+      "eer": 0.2885522427007733,
+      "pr_auc": 0.5522899783777537
+    },
+    {
+      "run": "cae-nomotion_s0",
+      "variant": "cae-nomotion",
+      "score": "mean",
+      "protocol": "global",
+      "auc": 0.8542861845133454,
+      "eer": 0.21606280883628115,
+      "pr_auc": 0.6381852154859093
+    },
+    {
+      "run": "cae-nomotion_s0",
+      "variant": "cae-nomotion",
+      "score": "patch_max",
+      "protocol": "per-video",
+      "auc": 0.7492273061012983,
+      "eer": 0.3147078824521601,
+      "pr_auc": 0.5001314790513097
+    },
+    {
+      "run": "cae-nomotion_s0",
+      "variant": "cae-nomotion",
+      "score": "patch_max",
+      "protocol": "global",
+      "auc": 0.8128559319580221,
+      "eer": 0.2736946470357656,
+      "pr_auc": 0.5765001066028598
+    },
+    {
+      "run": "cae_s0",
+      "variant": "cae",
+      "score": "mean",
+      "protocol": "per-video",
+      "auc": 0.7905086388783303,
+      "eer": 0.28552044110135766,
+      "pr_auc": 0.5836194550587778
+    },
+    {
+      "run": "cae_s0",
+      "variant": "cae",
+      "score": "mean",
+      "protocol": "global",
+      "auc": 0.8353678975079287,
+      "eer": 0.25246099271562117,
+      "pr_auc": 0.6399092499755765
+    },
+    {
+      "run": "cae_s0",
+      "variant": "cae",
+      "score": "patch_max",
+      "protocol": "per-video",
+      "auc": 0.7947102924516255,
+      "eer": 0.2598439708624847,
+      "pr_auc": 0.5475268526510906
+    },
+    {
+      "run": "cae_s0",
+      "variant": "cae",
+      "score": "patch_max",
+      "protocol": "global",
+      "auc": 0.823281801228218,
+      "eer": 0.24912225722201767,
+      "pr_auc": 0.5697972824450237
+    },
+    {
+      "run": "cae_s1",
+      "variant": "cae",
+      "score": "mean",
+      "protocol": "per-video",
+      "auc": 0.7903631062768004,
+      "eer": 0.2857843160909642,
+      "pr_auc": 0.5862635936337393
+    },
+    {
+      "run": "cae_s1",
+      "variant": "cae",
+      "score": "mean",
+      "protocol": "global",
+      "auc": 0.836940289920059,
+      "eer": 0.249779183914975,
+      "pr_auc": 0.6415925102580696
+    },
+    {
+      "run": "cae_s1",
+      "variant": "cae",
+      "score": "patch_max",
+      "protocol": "per-video",
+      "auc": 0.7929245079035362,
+      "eer": 0.25800236749735705,
+      "pr_auc": 0.5442585727168235
+    },
+    {
+      "run": "cae_s1",
+      "variant": "cae",
+      "score": "patch_max",
+      "protocol": "global",
+      "auc": 0.8246730724829842,
+      "eer": 0.24560576454797062,
+      "pr_auc": 0.5699619826731552
+    },
+    {
+      "run": "cae_s2",
+      "variant": "cae",
+      "score": "mean",
+      "protocol": "per-video",
+      "auc": 0.7895083313412403,
+      "eer": 0.28635512497475857,
+      "pr_auc": 0.5821097933590812
+    },
+    {
+      "run": "cae_s2",
+      "variant": "cae",
+      "score": "mean",
+      "protocol": "global",
+      "auc": 0.8355626137720193,
+      "eer": 0.25268180880064617,
+      "pr_auc": 0.6400788661608907
+    },
+    {
+      "run": "cae_s2",
+      "variant": "cae",
+      "score": "patch_max",
+      "protocol": "per-video",
+      "auc": 0.7900228806110207,
+      "eer": 0.26160497798056703,
+      "pr_auc": 0.5441183184805303
+    },
+    {
+      "run": "cae_s2",
+      "variant": "cae",
+      "score": "patch_max",
+      "protocol": "global",
+      "auc": 0.82216925286119,
+      "eer": 0.2486375661473862,
+      "pr_auc": 0.567013077919324
+    },
+    {
+      "run": "vit_s0",
+      "variant": "vit",
+      "score": "mean",
+      "protocol": "per-video",
+      "auc": 0.8031097716244789,
+      "eer": 0.26477147785584476,
+      "pr_auc": 0.6020117788321635
+    },
+    {
+      "run": "vit_s0",
+      "variant": "vit",
+      "score": "mean",
+      "protocol": "global",
+      "auc": 0.8786443933965457,
+      "eer": 0.18173256596921142,
+      "pr_auc": 0.7183676231903102
+    },
+    {
+      "run": "vit_s0",
+      "variant": "vit",
+      "score": "patch_max",
+      "protocol": "per-video",
+      "auc": 0.8153271094037677,
+      "eer": 0.24564882345255207,
+      "pr_auc": 0.5945367959517294
+    },
+    {
+      "run": "vit_s0",
+      "variant": "vit",
+      "score": "patch_max",
+      "protocol": "global",
+      "auc": 0.848813295661741,
+      "eer": 0.28090538956430333,
+      "pr_auc": 0.7001633148741694
+    },
+    {
+      "run": "vit_s1",
+      "variant": "vit",
+      "score": "mean",
+      "protocol": "per-video",
+      "auc": 0.8062471556995141,
+      "eer": 0.2616104995426848,
+      "pr_auc": 0.604607466112067
+    },
+    {
+      "run": "vit_s1",
+      "variant": "vit",
+      "score": "mean",
+      "protocol": "global",
+      "auc": 0.8786074128502619,
+      "eer": 0.18037013211659755,
+      "pr_auc": 0.7190346136421406
+    },
+    {
+      "run": "vit_s1",
+      "variant": "vit",
+      "score": "patch_max",
+      "protocol": "per-video",
+      "auc": 0.8128256329658974,
+      "eer": 0.24882084488994738,
+      "pr_auc": 0.5891663331163927
+    },
+    {
+      "run": "vit_s1",
+      "variant": "vit",
+      "score": "patch_max",
+      "protocol": "global",
+      "auc": 0.8477384934357441,
+      "eer": 0.2836733161741124,
+      "pr_auc": 0.6979256115507066
+    },
+    {
+      "run": "vit_s2",
+      "variant": "vit",
+      "score": "mean",
+      "protocol": "per-video",
+      "auc": 0.8006806322903179,
+      "eer": 0.26776022055067883,
+      "pr_auc": 0.6004943902454948
+    },
+    {
+      "run": "vit_s2",
+      "variant": "vit",
+      "score": "mean",
+      "protocol": "global",
+      "auc": 0.8775109651727702,
+      "eer": 0.17940074996733466,
+      "pr_auc": 0.7173553105696437
+    },
+    {
+      "run": "vit_s2",
+      "variant": "vit",
+      "score": "patch_max",
+      "protocol": "per-video",
+      "auc": 0.8126284807185195,
+      "eer": 0.25101244105384446,
+      "pr_auc": 0.5926898323666577
+    },
+    {
+      "run": "vit_s2",
+      "variant": "vit",
+      "score": "patch_max",
+      "protocol": "global",
+      "auc": 0.8482369652158289,
+      "eer": 0.2795860146162709,
+      "pr_auc": 0.6977082250378712
+    }
+  ]
+}
