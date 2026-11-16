@@ -1,0 +1,689 @@
+{
+  "fps_video": 10,
+  "smoothing_sigma": 3,
+  "models": {
+    "pca": {
+      "tau": 0.04512304779889811,
+      "events": 12,
+      "events_detected": 12,
+      "event_recall": 1.0,
+      "median_delay_frames": 20.5,
+      "median_delay_sec": 2.05,
+      "false_alarm_episodes": 2,
+      "normal_hours": 0.010055555555555557,
+      "false_alarms_per_hour": 198.89502762430936,
+      "missed": [],
+      "event_detail": [
+        {
+          "video": "Test001",
+          "start": 61,
+          "end": 180,
+          "frames": 120,
+          "detected": true,
+          "delay_frames": 66,
+          "frac_frames_flagged": 0.45,
+          "area_pct": 0.8946058485243054,
+          "peak_over_tau": 1.4719241263452207
+        },
+        {
+          "video": "Test002",
+          "start": 95,
+          "end": 180,
+          "frames": 86,
+          "detected": true,
+          "delay_frames": 0,
+          "frac_frames_flagged": 1.0,
+          "area_pct": 0.9279236312984496,
+          "peak_over_tau": 2.7936154413630914
+        },
+        {
+          "video": "Test003",
+          "start": 1,
+          "end": 146,
+          "frames": 146,
+          "detected": true,
+          "delay_frames": 8,
+          "frac_frames_flagged": 0.8904109589041096,
+          "area_pct": 1.2940010523687215,
+          "peak_over_tau": 2.084276723990404
+        },
+        {
+          "video": "Test004",
+          "start": 31,
+          "end": 180,
+          "frames": 150,
+          "detected": true,
+          "delay_frames": 4,
+          "frac_frames_flagged": 0.9733333333333334,
+          "area_pct": 3.6564670138888893,
+          "peak_over_tau": 2.6372301992985463
+        },
+        {
+          "video": "Test005",
+          "start": 1,
+          "end": 129,
+          "frames": 129,
+          "detected": true,
+          "delay_frames": 0,
+          "frac_frames_flagged": 0.9844961240310077,
+          "area_pct": 1.1396698865471577,
+          "peak_over_tau": 2.207824792052677
+        },
+        {
+          "video": "Test006",
+          "start": 1,
+          "end": 159,
+          "frames": 159,
+          "detected": true,
+          "delay_frames": 30,
+          "frac_frames_flagged": 0.7924528301886793,
+          "area_pct": 1.0936936992269393,
+          "peak_over_tau": 2.460497638616825
+        },
+        {
+          "video": "Test007",
+          "start": 46,
+          "end": 180,
+          "frames": 135,
+          "detected": true,
+          "delay_frames": 11,
+          "frac_frames_flagged": 0.8592592592592593,
+          "area_pct": 1.3768928433641976,
+          "peak_over_tau": 1.8128856123763384
+        },
+        {
+          "video": "Test008",
+          "start": 1,
+          "end": 180,
+          "frames": 180,
+          "detected": true,
+          "delay_frames": 0,
+          "frac_frames_flagged": 0.9777777777777777,
+          "area_pct": 1.6569010416666665,
+          "peak_over_tau": 1.4540811225011347
+        },
+        {
+          "video": "Test009",
+          "start": 1,
+          "end": 120,
+          "frames": 120,
+          "detected": true,
+          "delay_frames": 32,
+          "frac_frames_flagged": 0.7333333333333333,
+          "area_pct": 0.8637491861979167,
+          "peak_over_tau": 2.449395443497112
+        },
+        {
+          "video": "Test010",
+          "start": 1,
+          "end": 150,
+          "frames": 150,
+          "detected": true,
+          "delay_frames": 120,
+          "frac_frames_flagged": 0.14666666666666667,
+          "area_pct": 1.0833604600694446,
+          "peak_over_tau": 1.1332670851794786
+        },
+        {
+          "video": "Test011",
+          "start": 1,
+          "end": 180,
+          "frames": 180,
+          "detected": true,
+          "delay_frames": 65,
+          "frac_frames_flagged": 0.12222222222222222,
+          "area_pct": 1.4268437138310186,
+          "peak_over_tau": 1.0608483569861382
+        },
+        {
+          "video": "Test012",
+          "start": 88,
+          "end": 180,
+          "frames": 93,
+          "detected": true,
+          "delay_frames": 51,
+          "frac_frames_flagged": 0.25806451612903225,
+          "area_pct": 0.38274949596774194,
+          "peak_over_tau": 1.1272526060688044
+        }
+      ],
+      "run": "pca_s0",
+      "fps_cpu": 166.02756547025663
+    },
+    "cae-nomotion": {
+      "tau": 0.015615865864503996,
+      "events": 12,
+      "events_detected": 10,
+      "event_recall": 0.8333333333333334,
+      "median_delay_frames": 43.0,
+      "median_delay_sec": 4.3,
+      "false_alarm_episodes": 2,
+      "normal_hours": 0.010055555555555557,
+      "false_alarms_per_hour": 198.89502762430936,
+      "missed": [
+        {
+          "video": "Test007",
+          "start": 46,
+          "end": 180,
+          "frames": 135,
+          "detected": false,
+          "delay_frames": null,
+          "frac_frames_flagged": 0.0,
+          "area_pct": 1.3768928433641976,
+          "peak_over_tau": 0.9732724268784935
+        },
+        {
+          "video": "Test010",
+          "start": 1,
+          "end": 150,
+          "frames": 150,
+          "detected": false,
+          "delay_frames": null,
+          "frac_frames_flagged": 0.0,
+          "area_pct": 1.0833604600694446,
+          "peak_over_tau": 0.9892529809621929
+        }
+      ],
+      "event_detail": [
+        {
+          "video": "Test001",
+          "start": 61,
+          "end": 180,
+          "frames": 120,
+          "detected": true,
+          "delay_frames": 118,
+          "frac_frames_flagged": 0.016666666666666666,
+          "area_pct": 0.8946058485243054,
+          "peak_over_tau": 1.0134299700487726
+        },
+        {
+          "video": "Test002",
+          "start": 95,
+          "end": 180,
+          "frames": 86,
+          "detected": true,
+          "delay_frames": 5,
+          "frac_frames_flagged": 0.9418604651162791,
+          "area_pct": 0.9279236312984496,
+          "peak_over_tau": 1.3390193993694226
+        },
+        {
+          "video": "Test003",
+          "start": 1,
+          "end": 146,
+          "frames": 146,
+          "detected": true,
+          "delay_frames": 28,
+          "frac_frames_flagged": 0.136986301369863,
+          "area_pct": 1.2940010523687215,
+          "peak_over_tau": 1.124622002240264
+        },
+        {
+          "video": "Test004",
+          "start": 31,
+          "end": 180,
+          "frames": 150,
+          "detected": true,
+          "delay_frames": 5,
+          "frac_frames_flagged": 0.9666666666666667,
+          "area_pct": 3.6564670138888893,
+          "peak_over_tau": 2.115453331309211
+        },
+        {
+          "video": "Test005",
+          "start": 1,
+          "end": 129,
+          "frames": 129,
+          "detected": true,
+          "delay_frames": 5,
+          "frac_frames_flagged": 0.8604651162790697,
+          "area_pct": 1.1396698865471577,
+          "peak_over_tau": 1.198042583067108
+        },
+        {
+          "video": "Test006",
+          "start": 1,
+          "end": 159,
+          "frames": 159,
+          "detected": true,
+          "delay_frames": 52,
+          "frac_frames_flagged": 0.20754716981132076,
+          "area_pct": 1.0936936992269393,
+          "peak_over_tau": 1.0908445730194634
+        },
+        {
+          "video": "Test007",
+          "start": 46,
+          "end": 180,
+          "frames": 135,
+          "detected": false,
+          "delay_frames": null,
+          "frac_frames_flagged": 0.0,
+          "area_pct": 1.3768928433641976,
+          "peak_over_tau": 0.9732724268784935
+        },
+        {
+          "video": "Test008",
+          "start": 1,
+          "end": 180,
+          "frames": 180,
+          "detected": true,
+          "delay_frames": 86,
+          "frac_frames_flagged": 0.16666666666666666,
+          "area_pct": 1.6569010416666665,
+          "peak_over_tau": 1.210254880415847
+        },
+        {
+          "video": "Test009",
+          "start": 1,
+          "end": 120,
+          "frames": 120,
+          "detected": true,
+          "delay_frames": 55,
+          "frac_frames_flagged": 0.25833333333333336,
+          "area_pct": 0.8637491861979167,
+          "peak_over_tau": 1.1237205858856343
+        },
+        {
+          "video": "Test010",
+          "start": 1,
+          "end": 150,
+          "frames": 150,
+          "detected": false,
+          "delay_frames": null,
+          "frac_frames_flagged": 0.0,
+          "area_pct": 1.0833604600694446,
+          "peak_over_tau": 0.9892529809621929
+        },
+        {
+          "video": "Test011",
+          "start": 1,
+          "end": 180,
+          "frames": 180,
+          "detected": true,
+          "delay_frames": 34,
+          "frac_frames_flagged": 0.7055555555555556,
+          "area_pct": 1.4268437138310186,
+          "peak_over_tau": 1.2964090809377584
+        },
+        {
+          "video": "Test012",
+          "start": 88,
+          "end": 180,
+          "frames": 93,
+          "detected": true,
+          "delay_frames": 58,
+          "frac_frames_flagged": 0.0967741935483871,
+          "area_pct": 0.38274949596774194,
+          "peak_over_tau": 1.0624678528289806
+        }
+      ],
+      "run": "cae-nomotion_s0",
+      "fps_cpu": 393.27293652961697
+    },
+    "cae": {
+      "tau": 0.04061960073428401,
+      "events": 12,
+      "events_detected": 9,
+      "event_recall": 0.75,
+      "median_delay_frames": 32.0,
+      "median_delay_sec": 3.2,
+      "false_alarm_episodes": 0,
+      "normal_hours": 0.010055555555555557,
+      "false_alarms_per_hour": 0.0,
+      "missed": [
+        {
+          "video": "Test007",
+          "start": 46,
+          "end": 180,
+          "frames": 135,
+          "detected": false,
+          "delay_frames": null,
+          "frac_frames_flagged": 0.0,
+          "area_pct": 1.3768928433641976,
+          "peak_over_tau": 0.9235712361037863
+        },
+        {
+          "video": "Test010",
+          "start": 1,
+          "end": 150,
+          "frames": 150,
+          "detected": false,
+          "delay_frames": null,
+          "frac_frames_flagged": 0.0,
+          "area_pct": 1.0833604600694446,
+          "peak_over_tau": 0.9789765456059147
+        },
+        {
+          "video": "Test012",
+          "start": 88,
+          "end": 180,
+          "frames": 93,
+          "detected": false,
+          "delay_frames": null,
+          "frac_frames_flagged": 0.0,
+          "area_pct": 0.38274949596774194,
+          "peak_over_tau": 0.9603339992553807
+        }
+      ],
+      "event_detail": [
+        {
+          "video": "Test001",
+          "start": 61,
+          "end": 180,
+          "frames": 120,
+          "detected": true,
+          "delay_frames": 85,
+          "frac_frames_flagged": 0.2833333333333333,
+          "area_pct": 0.8946058485243054,
+          "peak_over_tau": 1.2905005094544426
+        },
+        {
+          "video": "Test002",
+          "start": 95,
+          "end": 180,
+          "frames": 86,
+          "detected": true,
+          "delay_frames": 2,
+          "frac_frames_flagged": 0.9767441860465116,
+          "area_pct": 0.9279236312984496,
+          "peak_over_tau": 1.6518678968739664
+        },
+        {
+          "video": "Test003",
+          "start": 1,
+          "end": 146,
+          "frames": 146,
+          "detected": true,
+          "delay_frames": 75,
+          "frac_frames_flagged": 0.15753424657534246,
+          "area_pct": 1.2940010523687215,
+          "peak_over_tau": 1.1021689737104134
+        },
+        {
+          "video": "Test004",
+          "start": 31,
+          "end": 180,
+          "frames": 150,
+          "detected": true,
+          "delay_frames": 8,
+          "frac_frames_flagged": 0.9466666666666667,
+          "area_pct": 3.6564670138888893,
+          "peak_over_tau": 1.5747755787893682
+        },
+        {
+          "video": "Test005",
+          "start": 1,
+          "end": 129,
+          "frames": 129,
+          "detected": true,
+          "delay_frames": 4,
+          "frac_frames_flagged": 0.9147286821705426,
+          "area_pct": 1.1396698865471577,
+          "peak_over_tau": 1.243255397513718
+        },
+        {
+          "video": "Test006",
+          "start": 1,
+          "end": 159,
+          "frames": 159,
+          "detected": true,
+          "delay_frames": 32,
+          "frac_frames_flagged": 0.7672955974842768,
+          "area_pct": 1.0936936992269393,
+          "peak_over_tau": 1.5106590329387708
+        },
+        {
+          "video": "Test007",
+          "start": 46,
+          "end": 180,
+          "frames": 135,
+          "detected": false,
+          "delay_frames": null,
+          "frac_frames_flagged": 0.0,
+          "area_pct": 1.3768928433641976,
+          "peak_over_tau": 0.9235712361037863
+        },
+        {
+          "video": "Test008",
+          "start": 1,
+          "end": 180,
+          "frames": 180,
+          "detected": true,
+          "delay_frames": 0,
+          "frac_frames_flagged": 0.7944444444444444,
+          "area_pct": 1.6569010416666665,
+          "peak_over_tau": 1.2227477751936833
+        },
+        {
+          "video": "Test009",
+          "start": 1,
+          "end": 120,
+          "frames": 120,
+          "detected": true,
+          "delay_frames": 37,
+          "frac_frames_flagged": 0.6916666666666667,
+          "area_pct": 0.8637491861979167,
+          "peak_over_tau": 1.5121543317066253
+        },
+        {
+          "video": "Test010",
+          "start": 1,
+          "end": 150,
+          "frames": 150,
+          "detected": false,
+          "delay_frames": null,
+          "frac_frames_flagged": 0.0,
+          "area_pct": 1.0833604600694446,
+          "peak_over_tau": 0.9789765456059147
+        },
+        {
+          "video": "Test011",
+          "start": 1,
+          "end": 180,
+          "frames": 180,
+          "detected": true,
+          "delay_frames": 175,
+          "frac_frames_flagged": 0.027777777777777776,
+          "area_pct": 1.4268437138310186,
+          "peak_over_tau": 1.0106734846246848
+        },
+        {
+          "video": "Test012",
+          "start": 88,
+          "end": 180,
+          "frames": 93,
+          "detected": false,
+          "delay_frames": null,
+          "frac_frames_flagged": 0.0,
+          "area_pct": 0.38274949596774194,
+          "peak_over_tau": 0.9603339992553807
+        }
+      ],
+      "run": "cae_s0",
+      "fps_cpu": 261.855340313284
+    },
+    "vit": {
+      "tau": 0.08199081699638402,
+      "events": 12,
+      "events_detected": 9,
+      "event_recall": 0.75,
+      "median_delay_frames": 31.0,
+      "median_delay_sec": 3.1,
+      "false_alarm_episodes": 0,
+      "normal_hours": 0.010055555555555557,
+      "false_alarms_per_hour": 0.0,
+      "missed": [
+        {
+          "video": "Test007",
+          "start": 46,
+          "end": 180,
+          "frames": 135,
+          "detected": false,
+          "delay_frames": null,
+          "frac_frames_flagged": 0.0,
+          "area_pct": 1.3768928433641976,
+          "peak_over_tau": 0.9985659360373371
+        },
+        {
+          "video": "Test011",
+          "start": 1,
+          "end": 180,
+          "frames": 180,
+          "detected": false,
+          "delay_frames": null,
+          "frac_frames_flagged": 0.0,
+          "area_pct": 1.4268437138310186,
+          "peak_over_tau": 0.9888940670015159
+        },
+        {
+          "video": "Test012",
+          "start": 88,
+          "end": 180,
+          "frames": 93,
+          "detected": false,
+          "delay_frames": null,
+          "frac_frames_flagged": 0.0,
+          "area_pct": 0.38274949596774194,
+          "peak_over_tau": 0.9378340897341553
+        }
+      ],
+      "event_detail": [
+        {
+          "video": "Test001",
+          "start": 61,
+          "end": 180,
+          "frames": 120,
+          "detected": true,
+          "delay_frames": 70,
+          "frac_frames_flagged": 0.36666666666666664,
+          "area_pct": 0.8946058485243054,
+          "peak_over_tau": 1.2871487631222192
+        },
+        {
+          "video": "Test002",
+          "start": 95,
+          "end": 180,
+          "frames": 86,
+          "detected": true,
+          "delay_frames": 1,
+          "frac_frames_flagged": 0.9883720930232558,
+          "area_pct": 0.9279236312984496,
+          "peak_over_tau": 1.7945589665328563
+        },
+        {
+          "video": "Test003",
+          "start": 1,
+          "end": 146,
+          "frames": 146,
+          "detected": true,
+          "delay_frames": 71,
+          "frac_frames_flagged": 0.2328767123287671,
+          "area_pct": 1.2940010523687215,
+          "peak_over_tau": 1.181155754392783
+        },
+        {
+          "video": "Test004",
+          "start": 31,
+          "end": 180,
+          "frames": 150,
+          "detected": true,
+          "delay_frames": 11,
+          "frac_frames_flagged": 0.9266666666666666,
+          "area_pct": 3.6564670138888893,
+          "peak_over_tau": 1.6691850982232683
+        },
+        {
+          "video": "Test005",
+          "start": 1,
+          "end": 129,
+          "frames": 129,
+          "detected": true,
+          "delay_frames": 0,
+          "frac_frames_flagged": 0.9457364341085271,
+          "area_pct": 1.1396698865471577,
+          "peak_over_tau": 1.353618263436385
+        },
+        {
+          "video": "Test006",
+          "start": 1,
+          "end": 159,
+          "frames": 159,
+          "detected": true,
+          "delay_frames": 32,
+          "frac_frames_flagged": 0.7672955974842768,
+          "area_pct": 1.0936936992269393,
+          "peak_over_tau": 1.7031903567172941
+        },
+        {
+          "video": "Test007",
+          "start": 46,
+          "end": 180,
+          "frames": 135,
+          "detected": false,
+          "delay_frames": null,
+          "frac_frames_flagged": 0.0,
+          "area_pct": 1.3768928433641976,
+          "peak_over_tau": 0.9985659360373371
+        },
+        {
+          "video": "Test008",
+          "start": 1,
+          "end": 180,
+          "frames": 180,
+          "detected": true,
+          "delay_frames": 0,
+          "frac_frames_flagged": 0.8,
+          "area_pct": 1.6569010416666665,
+          "peak_over_tau": 1.2928608286086318
+        },
+        {
+          "video": "Test009",
+          "start": 1,
+          "end": 120,
+          "frames": 120,
+          "detected": true,
+          "delay_frames": 31,
+          "frac_frames_flagged": 0.7416666666666667,
+          "area_pct": 0.8637491861979167,
+          "peak_over_tau": 1.7179689829651157
+        },
+        {
+          "video": "Test010",
+          "start": 1,
+          "end": 150,
+          "frames": 150,
+          "detected": true,
+          "delay_frames": 123,
+          "frac_frames_flagged": 0.1,
+          "area_pct": 1.0833604600694446,
+          "peak_over_tau": 1.0653804693172793
+        },
+        {
+          "video": "Test011",
+          "start": 1,
+          "end": 180,
+          "frames": 180,
+          "detected": false,
+          "delay_frames": null,
+          "frac_frames_flagged": 0.0,
+          "area_pct": 1.4268437138310186,
+          "peak_over_tau": 0.9888940670015159
+        },
+        {
+          "video": "Test012",
+          "start": 88,
+          "end": 180,
+          "frames": 93,
+          "detected": false,
+          "delay_frames": null,
+          "frac_frames_flagged": 0.0,
+          "area_pct": 0.38274949596774194,
+          "peak_over_tau": 0.9378340897341553
+        }
+      ],
+      "run": "vit_s0",
+      "fps_cpu": 309.33753916826885
+    }
+  }
+}
