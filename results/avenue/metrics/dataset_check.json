@@ -1,0 +1,9 @@
+{
+  "train_videos": 16,
+  "test_videos": 21,
+  "train_frames": 15328,
+  "test_frames": 15324,
+  "test_anomalous_frames": 3712,
+  "test_anomalous_pct": 24.2,
+  "verified": true
+}

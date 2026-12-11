@@ -24,7 +24,7 @@
     "test_normal_mean": 0.004748291801661253,
     "test_anomalous_mean": 0.005700769834220409,
     "mannwhitney_u": 436207.5,
-    "p_value": 1.3872854796815689e-43,
+    "p_value": 1.3936527520682808e-43,
     "cohens_d": 0.9286072254180908
   },
   "anomaly_area_pct": {
